@@ -1,5 +1,7 @@
 # symbolic-wsp
 
+**Maturity: Research prototype.** Experimental evidence, not a demonstrated general method for improving pretrained models.
+
 Independent, harness-neutral research workbench for reversible weight interventions
 and symbolic regression. Python engine + JSON CLI + shared Claude Code/Codex skills.
 No Pi dependency, gradient descent, PPO, PointAdapter or vocabulary surgery.
